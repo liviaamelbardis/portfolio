@@ -6,7 +6,7 @@ Collected during the Wix rebuild, to address once every page is built.
 - [ ] Homepage says Senior Product Designer at Conveyor; both résumés end at EverBright (Feb 2026). Update the résumé.
 - [ ] Two different résumé PDFs were linked on Wix. The rebuild uses the About-section one everywhere. Confirm it's the right one.
 - [ ] "Design Leader" headline vs. senior IC title. Decide which role the site is targeting.
-- [ ] 140px sticky header is tall. Consider 80–90px.
+- [x] Header: 88px, still sticky (72px on phones)
 - [ ] Credit the Unsplash photo (Tom Barrett) or swap in your own.
 - [ ] Favicon (none on Wix either).
 
@@ -55,6 +55,6 @@ Collected during the Wix rebuild, to address once every page is built.
 - [ ] Competitor logos: keep, or name the companies in text?
 
 ## Site-wide design decisions (from all three case studies)
-- [ ] Section title color rule. This page had every section title plum, consistently. The other two pages were mixed. Pick: all plum or all dark gray (currently dark).
-- [ ] Poppins Light for numbers/eyebrows (two pages used it) or SemiBold everywhere (current)?
-- [ ] One image frame style instead of three.
+- [x] Section titles dark gray; eyebrow labels above them plum
+- [x] Numbers: Poppins SemiBold in gray everywhere
+- [x] Frames: UI screenshots framed; boards, mockups, logos unframed

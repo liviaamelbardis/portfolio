@@ -28,7 +28,7 @@
   --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
 
   --container: 980px;
-  --header-h: 140px;
+  --header-h: 88px;
   --radius: 12px;
   --ease: 0.4s ease;
 }
@@ -230,7 +230,7 @@ h1 em, h2 em { font-style: italic; }
 /* Smaller screens. The Wix mobile layout wasn't captured, so this is new. */
 
 @media (max-width: 900px) {
-  :root { --header-h: 88px; }
+  :root { --header-h: 72px; }
   .site-header .inner { padding-inline: 24px; }
   .site-nav { gap: 12px; }
   .site-nav .btn { width: auto; min-width: 0; font-size: 17px; padding: 0 18px; }
@@ -275,7 +275,7 @@ h1 em, h2 em { font-style: italic; }
 .cs h2 { font-size: 38px; margin-bottom: 48px; }
 .cs h3 { font-size: 24px; margin: 72px 0 32px; }
 .cs h4 { font-family: var(--heading); font-weight: 600; font-size: 16px; margin: 48px 0 16px; }
-.cs .phase { font-family: var(--heading); font-weight: 600; font-size: 14px; margin: 0 0 8px; }
+.cs .phase { font-family: var(--heading); font-weight: 600; font-size: 14px; margin: 0 0 8px; color: var(--plum); }
 
 .cs-hero { padding: 64px 0 84px; }
 .tags { list-style: none; padding: 0; margin: 0 0 32px; display: flex; flex-wrap: wrap; gap: 12px; }
@@ -303,7 +303,7 @@ h1 em, h2 em { font-style: italic; }
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 40px 0; }
 .grid2 > div { background: var(--white); border: 1px solid #c8c8c8; padding: 20px 24px; margin: 0 0 -1px -1px; font-size: 14px; line-height: 1.6; }
 .grid2 > div:nth-child(odd) { margin-left: 0; }
-.grid2 .big { font-family: var(--heading); font-weight: 600; font-size: 28px; line-height: 1.3; margin: 0 0 8px; }
+.grid2 .big { font-family: var(--heading); font-weight: 600; font-size: 28px; line-height: 1.3; margin: 0 0 8px; color: var(--ink-soft); }
 .grid2 p { margin: 0; }
 .stats2 > div:first-child { border-radius: 4px 0 0 4px; }
 .stats2 > div:last-child { border-radius: 0 4px 4px 0; }
@@ -318,7 +318,7 @@ h1 em, h2 em { font-style: italic; }
 
 .numbered { list-style: none; padding: 0; margin: 32px 0 40px; font-family: var(--heading); font-weight: 600; font-size: 16px; line-height: 1.5; }
 .numbered li { display: grid; grid-template-columns: 73px minmax(0, 1fr); margin-bottom: 26px; }
-.numbered .n { color: var(--ink); }
+.numbered .n { color: var(--ink-soft); }
 .numbered .detail { display: block; font-family: var(--body); font-weight: 400; margin-top: 4px; }
 
 .dash { list-style: none; padding: 0; margin: 0 0 24px; }
@@ -361,13 +361,12 @@ figcaption { font-size: 14px; line-height: 1.6; text-align: center; margin-top: 
 .logos li:nth-child(4) { margin-left: 120px; }
 .logos img { width: 100%; height: 58px; object-fit: cover; }
 .pointer { text-align: right; font-size: 14px; margin-top: 24px; }
-.mat { background: var(--page); border: 2px solid var(--page); border-radius: 5px; padding: 8px; }
 
 .card { background: var(--white); border: 1px solid #c8c8c8; border-radius: 8px; padding: 24px; font-size: 14px; line-height: 1.6; }
 .card .big { font-family: var(--heading); font-weight: 600; font-size: 28px; line-height: 1.3; margin: 0 0 8px; color: var(--ink-soft); }
 .card p { margin: 0; }
 .mvp { margin: 40px 0; font-size: 16px; }
-.mvp .phase { color: var(--ink-soft); }
+.mvp .phase { color: var(--plum); }
 .mvp h3 { margin: 0 0 32px; font-size: 28px; }
 .mvp .row { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; margin-bottom: 28px; }
 .mvp .row:last-child { margin-bottom: 0; }
