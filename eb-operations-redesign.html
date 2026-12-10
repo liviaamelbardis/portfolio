@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ops Redesign | Livia Abuls</title>
+  <meta name="claude:search" content="A product design case study page about redesigning an internal operations workflow for a solar financing platform, behind a simple password screen. Covers research, an impact versus effort matrix, wireframes, usability testing, launch options, and results in stat cards. Light gray panels, white callout cards, and bordered card grids.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="./">Livia Abuls</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="btn" href="./#work">Work</a>
+        <a class="btn" href="./#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="gate" id="gate">
+      <form>
+        <h1>Guest Area</h1>
+        <p>Please enter the password below</p>
+        <label for="pw">Password</label>
+        <input id="pw" type="password" autocomplete="off" required>
+        <p class="error" role="alert"></p>
+        <button class="btn" type="submit">Go</button>
+      </form>
+    </section>
+
+    <article class="cs protected" id="protected" hidden>
+      <section class="cs-hero">
+        <div class="container"><div class="col">
+          <ul class="tags" aria-label="Project tags">
+            <li>RESEARCH</li><li>B2B ENTERPRISE SAAS</li><li>STRATEGY</li><li>SYSTEMS DESIGN</li>
+          </ul>
+          <h1>EverBright Operations Transformation</h1>
+          <p class="subtitle">Redesigning the deal processing workflow to scale operations, meet SLAs, and build a foundation for the future.</p>
+          <dl class="meta">
+            <div><dt>ROLE</dt><dd>Lead Product Designer</dd></div>
+            <div><dt>TEAM</dt><dd>Product Manager<br>Associate Product Designer (supported with usability testing)<br>Frontend Engineer<br>Backend Engineer</dd></div>
+            <div><dt>PLATFORM</dt><dd>SaaS Product, Internal Web Product</dd></div>
+          </dl>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="overview">
+        <div class="container"><div class="col">
+          <h2 id="overview">Overview</h2>
+          <p>EverBright scaled rapidly as a solar financing platform, but that growth put enormous pressure on internal operations team. Deal processors, responsible for reviewing and approving solar installation milestones, struggled with an inefficient, disjointed workflow that caused missed SLAs, partner frustration, and compounding manual overhead.</p>
+          <p>The Operations Transformation was an effort across two phases to reimagine this workflow from the ground up: starting with rigorous diagnosis, moving through internal and external research, and culminating in an MVP redesign that launched to all partners in June 2026.</p>
+          <div class="callout">
+            <h4>THE CORE PROBLEM</h4>
+            <p>How might we simplify the Operations Phase so deal processors of varying skill levels can efficiently conduct milestone reviews, provide detailed feedback for installers, and reduce downstream business risk, enabling install partners to quickly resolve problems and ultimately decrease milestone rejections.</p>
+          </div>
+          <ol class="timeline" aria-label="Project timeline">
+            <li><span>PHASE 1</span>Investigation Kickoff</li>
+            <li><span>PHASE 1</span>Internal Research</li>
+            <li><span>PHASE 1</span>Initial Enhancements</li>
+            <li><span>PHASE 2</span>External Research</li>
+            <li><span>PHASE 2</span>MVP Design</li>
+            <li><span>PHASE 2</span>Usability Testing</li>
+            <li><span>PHASE 2</span>Launch!</li>
+          </ol>
+        </div></div>
+      </section>
+
+      <section class="plain" aria-labelledby="phase1">
+        <div class="container"><div class="col">
+          <p class="phase">PHASE 1</p>
+          <h2 id="phase1">Diagnosing the Problem</h2>
+
+          <h3>Investigation Kickoff</h3>
+          <p>EverBright had grown quickly and seen great success — but that growth created mounting strain in the deal processing space. The team could not linearly scale to match volume, making it cost-prohibitive to continue operating as before.</p>
+          <p>The problem was clear: the internal milestone approval process was inefficient and disjointed, causing missed SLAs and partner frustration. The primary objective became focused first on improving the deal processing workflow to more closely meet SLAs and restore partner confidence.</p>
+          <div class="grid2 stats2">
+            <div><p class="big">573</p><p>M2 milestones auto-approved during the investigation period</p></div>
+            <div><p class="big">$14.3 Million</p><p>Total capex 'risked' on auto-approved M2s at the time of investigation</p></div>
+          </div>
+
+          <h3>Internal Research</h3>
+          <p>My product counterpart and I conducted a deep internal research phase to understand the true nature of the problem from the people closest to it: deal processors and their managers. Three core problem areas emerged.</p>
+          <h4>1. REVIEW PROCESS INEFFICIENCIES</h4>
+          <p>Deal processors lacked a defined set of review requirements and easy access to relevant data. The workflow could not scale to meet demand — processors were hunting through multiple systems to piece together information for each review.</p>
+          <blockquote class="quote">
+            <p>"You're trying to find a needle in a haystack."</p>
+            <footer>– EVERBRIGHT DEAL PROCESSOR, INTERNAL RESEARCH</footer>
+          </blockquote>
+          <h4>2. JOB CONTEXT</h4>
+          <p>Deal processors needed better communication and handoff systems to understand a job's full history and current status. Without it, work was being duplicated and critical context was lost between reviewers.</p>
+          <h4>3. WORKFLOW MANAGEMENT</h4>
+          <p>Processing managers had no reliable way to understand workload distribution or team performance. Reporting depended on manual lookups, and system downtime left the team without visibility into what to prioritize.</p>
+          <h4>SOLUTION PLANNING</h4>
+          <p>Following research synthesis, a cross-functional tech workshop identified short-term and long-term solution areas. The high-level project goals were established:</p>
+          <ol class="numbered">
+            <li><span class="n">01</span><span>Increase deal processor efficiency, measured in deals processed per day</span></li>
+            <li><span class="n">02</span><span>Meet deal processing SLAs consistently</span></li>
+            <li><span class="n">03</span><span>Reduce manual checks and configuration time</span></li>
+          </ol>
+
+          <h3>Initial Enhancements</h3>
+          <p>To allow time for planning longer-term redesign while still delivering short-term value, the team moved quickly on a first round of targeted improvements spanning workflow configuration, deal tracking, data capture, cancellation automation, and review process enhancements. We identified these improvements using an impact vs. effort matrix.</p>
+        </div>
+        <figure class="fig-mid" style="max-width:636px">
+          <img src="images/ops-1.webp" alt="Impact versus effort matrix of sticky notes, color-coded into do now, do later, and don't do, with team votes on each idea" width="1600" height="1138" loading="lazy">
+        </figure>
+        <div class="col">
+          <blockquote class="quote">
+            <p>"All workflow changes had to be completed at least 70 times over and manually. In the past, it was extremely challenging to ensure efficiency, accuracy, and uniformity. Now, it is incredibly easy."</p>
+            <footer>– NATALIE B., CONFIGURATION TEAM LEAD</footer>
+          </blockquote>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="phase2">
+        <div class="container"><div class="col">
+          <p class="phase">PHASE 2</p>
+          <h2 id="phase2">Validation, Redesign &amp; Testing</h2>
+
+          <h3>External Research</h3>
+          <p>Building on Phase 1 findings, the team expanded its scope outward — conducting 11 user interviews with solar installer partners across three organizations: Better Earth, Ambia Solar, and Generation Solar.</p>
+          <h4>RESEARCH GOALS</h4>
+          <ul class="dash">
+            <li>Understand market needs, frustrations, and motivations in the post-sale workflow</li>
+            <li>Validate insights against outstanding problems and proposed solutions from Phase 1</li>
+            <li>Explore whether EverBright could achieve our goals without changing the installer process</li>
+          </ul>
+          <h4>WHAT WE LEARNED</h4>
+          <p>Speed is everything for installers. Partners are laser-focused on getting paid. They're most frustrated by what slows them down, and they're willing to overlook other frictions if payment velocity is preserved.</p>
+          <p>EverBright wasn't meeting its partners' structural needs. In most scenarios, installers have multiple team members navigating the platform simultaneously — but the UI wasn't designed to support that at all.</p>
+          <p>The rejection process was a major differentiator, but not in a good way. Competitor analysis revealed that EverBright's rejection and resubmission process was significantly more painful than our competitors' processes.</p>
+          <div class="callout">
+            <h4>KEY TAKEAWAY</h4>
+            <p>External research confirmed we’re addressing the right problems. While the existing UI presents navigation challenges, the overall user flow remains intuitive. Importantly, the friction experienced by our internal team directly affects our partners, meaning that improving internal systems will ultimately resolve our partners’ most significant pain points.</p>
+          </div>
+
+          <h3>MVP Design</h3>
+          <p>The MVP phase translated research into a concrete design direction, anchored by three goals:</p>
+          <ol class="numbered">
+            <li><span class="n">01</span><span>Update the Ops UI to clearly surface the most important information and reduce visual clutter</span></li>
+            <li><span class="n">02</span><span>Make navigation easy for both installers and deal processors to complete their functions</span></li>
+            <li><span class="n">03</span><span>Migrate Ops to React to improve performance, enable faster development, and build the foundation for future vision work</span></li>
+          </ol>
+          <p>I began with lo-fi wireframes to test structural hypotheses around milestone navigation, task organization, and information hierarchy before moving to high-fidelity.</p>
+        </div>
+        <figure class="fig-wide">
+          <img src="images/ops-2.webp" alt="Two lo-fi wireframes of the Operations view: milestones listed as expandable sections, and a task details panel open beside them" width="1600" height="628" loading="lazy">
+        </figure>
+        <div class="col">
+          <h3>Usability Testing</h3>
+          <p>Before handoff, I facilitated structured usability sessions with 7 participants across internal and external roles. The goal was to validate the MVP and catch remaining friction before beginning the final design phase.</p>
+          <h4>KEY INSIGHTS</h4>
+          <div class="grid2 grid4">
+            <div><p class="big">01</p><p><strong>New elements will require training support</strong><br>All users completed tasks successfully but many missed new UI elements. Not a design flaw, but a change management opportunity. Training materials became a launch requirement.</p></div>
+            <div><p class="big">02</p><p><strong>Project tab missing key details</strong><br>Deal Processors needed azimuth, tilt, and array-level data in the project tab to fully move off the project phase. These details were addressed in the final design.</p></div>
+            <div><p class="big">03</p><p><strong>System photos created a regression</strong><br>Splitting system photos into subtasks was well-received, but inadvertently removed bulk download. A "download all" button was prioritized for final design.</p></div>
+            <div><p class="big">04</p><p><strong>Handoff flows needed more detail</strong><br>Review flows needed to explicitly cover primary-to-secondary handoff, rejection and approval comments, and change highlighting on resubmission.</p></div>
+          </div>
+        </div>
+        <figure class="fig-wide">
+          <img src="images/ops-3.webp" alt="High-fidelity Operations screens: a milestone task list with statuses, and an installer payments view with a cost breakdown" width="1600" height="605" loading="lazy">
+        </figure>
+        </div>
+      </section>
+
+      <section class="plain" aria-labelledby="launch">
+        <div class="container"><div class="col">
+          <h2 id="launch">Launch and Impact</h2>
+
+          <h3>The Launch Decision</h3>
+          <p>Due to company prioritization changes, the build got pushed up against EverBright's sales season – a period when large releases were typically restricted to ease the burden of product changes on customers. I pitched the idea of forgoing a beta launch to my product counterpart, who aligned on my reasoning. We then brought the pitch to leadership together.</p>
+          <p>Four possible launch pathways were presented, each highlighting different business-wide implications:</p>
+          <ol class="numbered">
+            <li><span class="n">01</span><span>Shortened beta in May, full launch at start of sales season<span class="detail">Minimal context switching for internal users, but all users must learn the new system at the start of peak season.</span></span></li>
+            <li><span class="n">02</span><span>Bypass beta, launch fully before sales season<span class="detail">No context switching, high volume of feedback, ample time for final development and training. Risk: impact of bugs potentially larger.</span></span></li>
+            <li><span class="n">03</span><span>Beta with limited partner set through sales season, full launch afterwards<span class="detail">Post-sales season launch with a long beta period. Downside: extended support requirements and extended context switching for internal teams.</span></span></li>
+            <li><span class="n">04</span><span>Push beta and full launch to fall<span class="detail">Post-sales season launch with lowest feedback volume, increasing risk from compounding projects and low opportunity to validate ahead of time.</span></span></li>
+          </ol>
+          <div class="callout">
+            <h4>OUTCOME</h4>
+            <p>We prioritized QA and other testing to reduce risk and enable a full-feature release to all customers ahead of sales season – my team and I's preferred approach. The launch resulted in zero app downtime and no customer-reported bugs during the release period.</p>
+          </div>
+
+          <h3>Key Results</h3>
+          <div class="grid2 grid4">
+            <div><p class="big">95% +</p><p>Milestones reviewed on time after launch, SLA expectations successfully maintained.</p></div>
+            <div><p class="big">7%</p><p>Decrease in milestone rejection rate, measured from the month preceding to the month following launch.</p></div>
+            <div><p class="big">2 minute</p><p>Reduction in average time-per-review. This represents a 20% capacity increase with zero additional headcount required.</p></div>
+            <div><p class="big">70%</p><p>Decrease in engineering maintenance time on legacy code (reported by engineering).</p></div>
+          </div>
+
+          <h4>ADDITIONAL IMPACT</h4>
+          <ul class="bullets">
+            <li>Unique URL and URL sub-routing enables users to immediately share and investigate issues with their team – eliminating the need to manually type out job &amp; organization details entirely</li>
+            <li>Integrated design system into the product and contributing over 10 components and patterns, maintaining consistency across EverBright's products</li>
+          </ul>
+        </div>
+        <figure class="fig-mid">
+          <img src="images/ops-4.webp" alt="Zoomed-out view of the final Figma file, organized into overview, components, primary user flows, workflow scenarios, responsive design direction, and grids" width="1600" height="1012" loading="lazy">
+          <figcaption>Due to the scale of this project, my engineering partner and I decided to work collaboratively on the final design &amp; build rather than move through a traditional handoff: he built the foundations as I finalized the design. This approach worked really well – eliminating bottlenecks and enabling us to test and QA the product incrementally. Above is a peek into my final design file.</figcaption>
+        </figure>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Livia Abuls | Milwaukee, Wisconsin</span>
+      <nav aria-label="Footer">
+        <a href="https://www.linkedin.com/in/livia-abuls/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="files/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="./#work">Recent Work</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/gate.js"></script>
+</body>
+</html>

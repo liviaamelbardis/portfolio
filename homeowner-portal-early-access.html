@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Early Access | Livia Abuls</title>
+  <meta name="claude:search" content="A product design case study page about an early access customer dashboard for solar homeowners, behind a simple password screen. Covers discovery, competitive analysis with competitor logos, an MVP requirements card, a preference test between a stepper and a donut progress tracker, responsive web and mobile designs, and pilot results.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="./">Livia Abuls</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="btn" href="./#work">Work</a>
+        <a class="btn" href="./#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="gate" id="gate">
+      <form>
+        <h1>Guest Area</h1>
+        <p>Please enter the password below</p>
+        <label for="pw">Password</label>
+        <input id="pw" type="password" autocomplete="off" required>
+        <p class="error" role="alert"></p>
+        <button class="btn" type="submit">Go</button>
+      </form>
+    </section>
+
+    <article class="cs protected" id="protected" hidden>
+      <section class="cs-hero">
+        <div class="container"><div class="col">
+          <ul class="tags" aria-label="Project tags">
+            <li>B2C</li><li>RESPONSIVE DESIGN</li><li>MOBILE APP</li>
+          </ul>
+          <h1>Customer Dashboard Early Access</h1>
+          <p class="subtitle">Introducing an early access dashboard within the customer portal, improving process transparency and empowering homeowners during their solar installation.</p>
+          <dl class="meta">
+            <div><dt>ROLE</dt><dd>Lead Product Designer</dd></div>
+            <div><dt>AUDIENCE</dt><dd>Residential solar homeowners (B2C)</dd></div>
+            <div><dt>PLATFORM</dt><dd>MyEverBright: Responsive Web &amp; Mobile App</dd></div>
+          </dl>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="overview">
+        <div class="container"><div class="col">
+          <h2 id="overview">Overview</h2>
+          <p>EverBright is a residential solar financing company. After a homeowner signs a contract, there is a significant period of time before their solar system is fully installed and operational. <strong>Until that point, EverBright's communication with the customer is fragmented and largely mediated by third parties</strong>: the installer, DocuSign for contract signing, and qualification steps that aren't obviously branded as EverBright at all.</p>
+          <p>Customers are only formally invited to register for MyEverBright ("the Homeowner Portal") after their system is fully installed and confirmed in service. Everything before that point happens without a direct, consistent communication channel between EverBright and the homeowner.</p>
+          <div class="callout">
+            <h4>THE PROBLEM</h4>
+            <p>Customers lack visibility into the process that needs to happen from signed contract to a fully operational solar system. Due to severe lack of communication during that process, customers lose trust in the process and in turn, the EverBright brand. This results in poor customer satisfaction scores and reviews.</p>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="plain" aria-labelledby="discovery">
+        <div class="container"><div class="col">
+          <p class="phase">DISCOVERY</p>
+          <h2 id="discovery">Understanding the Problem</h2>
+          <p>Due to constraints provided by EverBright's legal team, I was not able to interview homeowners directly, so I came up with a structured discovery plan to understand pain points from multiple angles and to align on a clear direction before committing to a solution.</p>
+          <table class="methods">
+            <thead><tr><th scope="col">METHODOLOGY</th><th scope="col">GOAL</th></tr></thead>
+            <tbody>
+              <tr><td>Stakeholder interviews</td><td>Understand pain points of our users from an internal perspective — capturing what EverBright's own teams have observed from interfacing with customers</td></tr>
+              <tr><td>Competitive analysis</td><td>Discover how other companies are solving the post-sale customer communication problem and identify patterns worth adopting or avoiding</td></tr>
+            </tbody>
+          </table>
+
+          <h3 class="sub">COMPETITIVE ANALYSIS</h3>
+          <div class="split">
+            <p>I analyzed four competitors, mapping their post-sale customer journeys and identifying design patterns.</p>
+            <ul class="logos" aria-label="Competitors analyzed">
+              <li><img src="images/logo-sunpower.webp" alt="SunPower" loading="lazy"></li>
+              <li><img src="images/logo-project-solar.webp" alt="Project Solar" loading="lazy"></li>
+              <li><img src="images/logo-sunrun.webp" alt="Sunrun" loading="lazy"></li>
+              <li><img src="images/logo-tesla-energy.webp" alt="Tesla Energy" loading="lazy"></li>
+            </ul>
+          </div>
+          <div class="grid2 pair">
+            <div><p class="big">01</p><p><strong>Immediate portal access</strong><br>Competitors invite customers to create their account much earlier in the process, often before or immediately after contract signing, rather than waiting until post-install.</p></div>
+            <div><p class="big">02</p><p><strong>User education</strong><br>Most competitors gave customers a clear outline of all steps in the process, with explicit action items and what to expect at each stage.</p></div>
+          </div>
+
+          <h3 class="sub">SOLUTION VALIDATION</h3>
+          <p>Digging in with representatives from cross-functional teams only emphasized the negative impact of EverBright's approach to getting customer in the homeowner portal after installation. Sales teams reported many instances of installers receiving inquiries from <strong>frustrated homeowners</strong>, EverBright's <strong>high volume of related customer support inquiries</strong>, and <strong>increased company risk</strong> due to decentralization of information.</p>
+          <p>My competitive analysis validated that all of EverBright's competitors are utilizing a solution similar to what we had proposed, and <strong>emphasized the importance of catching up with the market</strong> and the positive impact that will have on EverBright's business processes.</p>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="requirements">
+        <div class="container"><div class="col">
+          <p class="phase">REQUIREMENTS &amp; PRIORITIZATION</p>
+          <h2 id="requirements">Defining the MVP Approach</h2>
+          <p>Discovery led to a clear set of requirements, prioritized by impact and feasibility. My Product partner and I focused the MVP on what would most directly address the trust gap between contract signing and the system becoming operational – giving customers something meaningful without over-engineering the first release.</p>
+
+          <div class="card mvp">
+            <p class="phase">PHASE 1 – MVP</p>
+            <h3>Early Access Foundations</h3>
+            <div class="row">
+              <div class="label"><strong>Adoption Strategy</strong><em>Working x-functionally with marketing &amp; legal teams to understand how we can get users into the portal earlier</em></div>
+              <p>Outbound communications via email + text at key milestones (contract signed, qualification complete, install complete, in-service achieved) encouraging consistent visits to portal for more information.</p>
+            </div>
+            <div class="row">
+              <div class="label"><strong>Features</strong><em>Determining what features are essential to provide initial value to homeowners while maintaining engineering feasibility</em></div>
+              <ul>
+                <li>Installer and sales organization contact information</li>
+                <li>Access to signed contract and all previous versions</li>
+                <li>Milestone expectations and context</li>
+                <li>Ability to complete digital welcome checklist</li>
+                <li>Scalable design to accommodate future homeowner actions</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub">KEY DESIGN CONSIDERATION</h3>
+          <div class="split even">
+            <div>
+              <p>A key challenge was designing this dashboard while maintaining the architecture and existing design elements within MyEverBright.</p>
+              <p>Certain structural pieces of the design, like the customer support card and FAQ styling, were out of scope for this project and needed to be incorporated as is.</p>
+              <p class="pointer">Existing design →</p>
+            </div>
+            <figure style="margin:0">
+              <div class="mat"><img src="images/ea-existing.webp" alt="The existing MyEverBright dashboard, with billing, system production, and customer support cards, an agreements section, and helpful articles" width="1191" height="1400" loading="lazy"></div>
+            </figure>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="plain" aria-labelledby="testing">
+        <div class="container"><div class="col">
+          <p class="phase">DESIGN &amp; TESTING</p>
+          <h2 id="testing">Preference Testing the Progress Tracker</h2>
+          <p>One of the biggest design decisions in the MVP was how to visualize the installation journey for the homeowner. After initial explorations, two mid-fidelity design directions were tested with internal users to determine which pattern best communicated progress and next steps.</p>
+
+          <div class="ab">
+            <div class="card"><p class="big">A</p><p><strong>Stepper layout ("pizza tracker")</strong><br>A vertical or horizontal step-by-step timeline showing each milestone in sequence, with clear indicators of completed, in-progress, and upcoming states.</p></div>
+            <figure><div class="frame"><img src="images/ea-stepper.webp" alt="Option A: dashboard with a horizontal four-step progress tracker above expandable milestone sections" width="976" height="920" loading="lazy"></div></figure>
+          </div>
+          <div class="ab">
+            <div class="card"><p class="big">B</p><p><strong>Donut layout</strong><br>A circular progress visualization showing overall completion at a glance, with supporting detail beneath for individual milestone status.</p></div>
+            <figure><div class="frame"><img src="images/ea-donut.webp" alt="Option B: dashboard with a circular progress chart beside project details, above expandable milestone sections" width="974" height="814" loading="lazy"></div></figure>
+          </div>
+
+          <blockquote class="quote italic">
+            <p>9 out of 11 users preferred the pizza tracker layout compared to the donut tracker.</p>
+            <footer>– PREFERENCE TESTING RESULTS</footer>
+          </blockquote>
+
+          <h2 id="responsive" class="later">Responsive Design: Web &amp; Mobile App</h2>
+          <p>The Early Access experience was designed responsively across desktop and mobile web, and adapted for the HOP Mobile App — ensuring homeowners could access their installation status regardless of device.</p>
+          <div class="cards3">
+            <div class="card"><p class="big">01</p><p><strong>Desktop web</strong><br>Full-width dashboard with two-column layout, installation tracker and partner info on the left, support resources and EverBright contact on the right. FAQs surfaced at the bottom.</p></div>
+            <div class="card"><p class="big">02</p><p><strong>Mobile web</strong><br>Single-column layout maintaining the same information hierarchy. Timeline compressed for smaller viewports while preserving milestone status clarity and call-to-action accessibility.</p></div>
+            <div class="card"><p class="big">03</p><p><strong>Mobile app</strong><br>Adapted to match existing mobile app design language. Compressed timeline pattern, modified financing info card, and full-width buttons matching HOP implementation.</p></div>
+          </div>
+        </div>
+        <div class="devices">
+          <img src="images/ea-laptop.webp" alt="The final Early Access dashboard on a laptop, showing project status, a progress tracker, and EverBright support" width="1400" height="844" loading="lazy">
+          <img class="phone" src="images/ea-phone.webp" alt="Two phones showing the Early Access dashboard in the mobile app, including installation partner details and a financing overview" width="1400" height="1050" loading="lazy">
+        </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="impact">
+        <div class="container"><div class="col">
+          <p class="phase">IMPACT</p>
+          <h2 id="impact">Key Results</h2>
+          <p>The project launched as a pilot to customers of one of our legacy installers, providing early validation before broader rollout.</p>
+          <div class="stats4">
+            <div><p class="big">372</p><p>Users invited to register at contract signing</p></div>
+            <div><p class="big">159</p><p>Users completed registration</p></div>
+            <div><p class="big">123</p><p>Completed welcome checklists</p></div>
+            <div><p class="big">115</p><p>Approved ("passed") welcome checklists</p></div>
+          </div>
+          <p><strong>93% pass rate on the digital welcome checklist</strong> indicates significant improvement to internal workflows, this was previously a completely manual process.</p>
+          <p><strong>43% successful registration rate among invited users</strong> represents a strong early signal for product-market fit.</p>
+          <div class="callout">
+            <h4>SIGNIFICANCE</h4>
+            <p>Inviting customers into MyEverBright earlier expanded the ways in which the company can engage with homeowners. Customers previously had to rely on their solar installers to communicate the progress of the job. Now, EverBright can communicate directly with customers – increasing awareness within the install process, providing answers to commonly asked questions, and reassuring homeowners that they've made a responsible decision.</p>
+            <p style="margin-top:16px">Additionally, the install process previously required a manual call, the Early Access portal enabled EverBright to shift a major operational and experience improvement for both customers and the EverBright team.</p>
+          </div>
+        </div></div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Livia Abuls | Milwaukee, Wisconsin</span>
+      <nav aria-label="Footer">
+        <a href="https://www.linkedin.com/in/livia-abuls/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="files/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="./#work">Recent Work</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/gate.js"></script>
+</body>
+</html>
