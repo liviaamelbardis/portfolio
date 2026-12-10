@@ -7,6 +7,9 @@
   <meta name="claude:search" content="A product design case study page about an early access customer dashboard for solar homeowners, behind a simple password screen. Covers discovery, competitive analysis with competitor logos, an MVP requirements card, a preference test between a stepper and a donut progress tracker, responsive web and mobile designs, and pilot results.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -47,6 +50,10 @@
             <div><dt>AUDIENCE</dt><dd>Residential solar homeowners (B2C)</dd></div>
             <div><dt>PLATFORM</dt><dd>MyEverBright: Responsive Web &amp; Mobile App</dd></div>
           </dl>
+          <div class="results" aria-label="Key results">
+            <p class="phase">RESULTS</p>
+            <ul><li><strong>43%</strong>of invited homeowners registered during the pilot</li><li><strong>93%</strong>pass rate on the new digital welcome checklist</li><li><strong>9 of 11</strong>internal testers preferred the stepper tracker that shipped</li></ul>
+          </div>
         </div></div>
       </section>
 
@@ -129,7 +136,7 @@
               <p class="pointer">Existing design →</p>
             </div>
             <figure style="margin:0">
-              <div class="frame"><img src="images/ea-existing.webp" alt="The existing MyEverBright dashboard, with billing, system production, and customer support cards, an agreements section, and helpful articles" width="1191" height="1400" loading="lazy"></div>
+              <div class="frame"><img src="images/ea-existing.webp" data-full="images/ea-existing-full.webp" alt="The existing MyEverBright dashboard, with billing, system production, and customer support cards, an agreements section, and helpful articles" width="1191" height="1400" loading="lazy"></div>
             </figure>
           </div>
         </div></div>
@@ -190,6 +197,12 @@
           </div>
         </div></div>
       </section>
+      <nav class="cs-next" aria-label="More work">
+        <div class="container">
+          <a href="./#work"><span class="label">← BACK</span><span class="title">All work</span></a>
+          <a class="next" href="eb-operations-redesign.html"><span class="label">NEXT CASE STUDY →</span><span class="title">EverBright Operations Transformation</span></a>
+        </div>
+      </nav>
     </article>
   </main>
 
@@ -204,5 +217,6 @@
     </div>
   </footer>
   <script src="js/gate.js"></script>
+  <script src="js/lightbox.js"></script>
 </body>
 </html>

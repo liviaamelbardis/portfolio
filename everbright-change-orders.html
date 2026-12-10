@@ -7,6 +7,9 @@
   <meta name="claude:search" content="A product design case study page about combining three confusing change order tasks into one guided flow on a solar financing platform, behind a simple password screen. Shows the problem in a card grid, before and after screenshots, two step-by-step user flows, and before and after rejection rate stats.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -47,6 +50,10 @@
             <div><dt>TEAM</dt><dd>Product Manager<br>Frontend Engineer<br>Backend Engineer</dd></div>
             <div><dt>PLATFORM</dt><dd>SaaS Product, Internal Web Product</dd></div>
           </dl>
+          <div class="results" aria-label="Key results">
+            <p class="phase">RESULTS</p>
+            <ul><li><strong>35% → 9%</strong>change order rejection rate, month before vs. month after release</li><li><strong>74%</strong>relative drop in rejections, meaning far less rework</li><li><strong>3 → 1</strong>change order tasks in the workflow</li></ul>
+          </div>
         </div></div>
       </section>
 
@@ -129,7 +136,7 @@
           </ol>
         </div>
         <figure class="fig-wide">
-          <div class="frame"><img src="images/co-3.webp" alt="NCCO user flow: a sequence of Generate Change Order modal screens connected by arrows, branching for keeping the current quote, selecting a new quote, and no applicable quotes" width="1600" height="696" loading="lazy"></div>
+          <div class="frame"><img src="images/co-3.webp" data-full="images/co-3-full.webp" alt="NCCO user flow: a sequence of Generate Change Order modal screens connected by arrows, branching for keeping the current quote, selecting a new quote, and no applicable quotes" width="1600" height="696" loading="lazy"></div>
         </figure>
         <div class="col">
           <h3>Homeowner Change Order (HCO) Flow</h3>
@@ -142,7 +149,7 @@
           </ol>
         </div>
         <figure class="fig-wide">
-          <div class="frame"><img src="images/co-4.webp" alt="HCO user flow: a sequence of Generate Change Order modal screens showing the signed quote, required new quote selection, and the generated change order sent for signature" width="1600" height="558" loading="lazy"></div>
+          <div class="frame"><img src="images/co-4.webp" data-full="images/co-4-full.webp" alt="HCO user flow: a sequence of Generate Change Order modal screens showing the signed quote, required new quote selection, and the generated change order sent for signature" width="1600" height="558" loading="lazy"></div>
         </figure>
         <div class="col">
           <div class="callout">
@@ -163,6 +170,12 @@
           <p>The reduction in rejection rate indicates a decreased amount of rework required for EverBright's partners, and an increased number of contracts that EverBright's internal team is able to process per day – directly contributing to maintaining SLA performance and increasing installer payment velocity.</p>
         </div></div>
       </section>
+      <nav class="cs-next" aria-label="More work">
+        <div class="container">
+          <a href="./#work"><span class="label">← BACK</span><span class="title">All work</span></a>
+          <a class="next" href="homeowner-portal-early-access.html"><span class="label">NEXT CASE STUDY →</span><span class="title">Customer Dashboard Early Access</span></a>
+        </div>
+      </nav>
     </article>
   </main>
 
@@ -177,5 +190,6 @@
     </div>
   </footer>
   <script src="js/gate.js"></script>
+  <script src="js/lightbox.js"></script>
 </body>
 </html>

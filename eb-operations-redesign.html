@@ -7,6 +7,9 @@
   <meta name="claude:search" content="A product design case study page about redesigning an internal operations workflow for a solar financing platform, behind a simple password screen. Covers research, an impact versus effort matrix, wireframes, usability testing, launch options, and results in stat cards. Light gray panels, white callout cards, and bordered card grids.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -47,6 +50,10 @@
             <div><dt>TEAM</dt><dd>Product Manager<br>Associate Product Designer (supported with usability testing)<br>Frontend Engineer<br>Backend Engineer</dd></div>
             <div><dt>PLATFORM</dt><dd>SaaS Product, Internal Web Product</dd></div>
           </dl>
+          <div class="results" aria-label="Key results">
+            <p class="phase">RESULTS</p>
+            <ul><li><strong>95%+</strong>of milestones reviewed on time after launch</li><li><strong>20%</strong>more review capacity, with no added headcount</li><li><strong>70%</strong>less engineering time maintaining legacy code</li></ul>
+          </div>
         </div></div>
       </section>
 
@@ -108,7 +115,7 @@
           <p>To allow time for planning longer-term redesign while still delivering short-term value, the team moved quickly on a first round of targeted improvements spanning workflow configuration, deal tracking, data capture, cancellation automation, and review process enhancements. We identified these improvements using an impact vs. effort matrix.</p>
         </div>
         <figure class="fig-mid" style="max-width:636px">
-          <img src="images/ops-1.webp" alt="Impact versus effort matrix of sticky notes, color-coded into do now, do later, and don't do, with team votes on each idea" width="1600" height="1138" loading="lazy">
+          <img src="images/ops-1.webp" data-full="images/ops-1-full.webp" alt="Impact versus effort matrix of sticky notes, color-coded into do now, do later, and don't do, with team votes on each idea" width="1600" height="1138" loading="lazy">
         </figure>
         <div class="col">
           <blockquote class="quote">
@@ -150,7 +157,7 @@
           <p>I began with lo-fi wireframes to test structural hypotheses around milestone navigation, task organization, and information hierarchy before moving to high-fidelity.</p>
         </div>
         <figure class="fig-wide">
-          <div class="frame"><img src="images/ops-2.webp" alt="Two lo-fi wireframes of the Operations view: milestones listed as expandable sections, and a task details panel open beside them" width="1600" height="628" loading="lazy"></div>
+          <div class="frame"><img src="images/ops-2.webp" data-full="images/ops-2-full.webp" alt="Two lo-fi wireframes of the Operations view: milestones listed as expandable sections, and a task details panel open beside them" width="1600" height="628" loading="lazy"></div>
         </figure>
         <div class="col">
           <h3>Usability Testing</h3>
@@ -164,7 +171,7 @@
           </div>
         </div>
         <figure class="fig-wide">
-          <div class="frame"><img src="images/ops-3.webp" alt="High-fidelity Operations screens: a milestone task list with statuses, and an installer payments view with a cost breakdown" width="1600" height="605" loading="lazy"></div>
+          <div class="frame"><img src="images/ops-3.webp" data-full="images/ops-3-full.webp" alt="High-fidelity Operations screens: a milestone task list with statuses, and an installer payments view with a cost breakdown" width="1600" height="605" loading="lazy"></div>
         </figure>
         </div>
       </section>
@@ -202,11 +209,17 @@
           </ul>
         </div>
         <figure class="fig-mid">
-          <img src="images/ops-4.webp" alt="Zoomed-out view of the final Figma file, organized into overview, components, primary user flows, workflow scenarios, responsive design direction, and grids" width="1600" height="1012" loading="lazy">
+          <img src="images/ops-4.webp" data-full="images/ops-4-full.webp" alt="Zoomed-out view of the final Figma file, organized into overview, components, primary user flows, workflow scenarios, responsive design direction, and grids" width="1600" height="1012" loading="lazy">
           <figcaption>Due to the scale of this project, my engineering partner and I decided to work collaboratively on the final design &amp; build rather than move through a traditional handoff: he built the foundations as I finalized the design. This approach worked really well – eliminating bottlenecks and enabling us to test and QA the product incrementally. Above is a peek into my final design file.</figcaption>
         </figure>
         </div>
       </section>
+      <nav class="cs-next" aria-label="More work">
+        <div class="container">
+          <a href="./#work"><span class="label">← BACK</span><span class="title">All work</span></a>
+          <a class="next" href="everbright-change-orders.html"><span class="label">NEXT CASE STUDY →</span><span class="title">Combined Change Orders</span></a>
+        </div>
+      </nav>
     </article>
   </main>
 
@@ -221,5 +234,6 @@
     </div>
   </footer>
   <script src="js/gate.js"></script>
+  <script src="js/lightbox.js"></script>
 </body>
 </html>
