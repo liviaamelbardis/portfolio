@@ -60,8 +60,8 @@
       <section class="panel" aria-labelledby="overview">
         <div class="container"><div class="col">
           <h2 id="overview">Overview</h2>
-          <p>EverBright scaled rapidly as a solar financing platform, but that growth put enormous pressure on internal operations team. Deal processors, responsible for reviewing and approving solar installation milestones, struggled with an inefficient, disjointed workflow that caused missed SLAs, partner frustration, and compounding manual overhead.</p>
-          <p>The Operations Transformation was an effort across two phases to reimagine this workflow from the ground up: starting with rigorous diagnosis, moving through internal and external research, and culminating in an MVP redesign that launched to all partners in June 2026.</p>
+          <p>EverBright scaled rapidly as a solar financing platform, but that growth put enormous pressure on EverBright's internal operations team. Deal processors, responsible for reviewing and approving solar installation milestones, struggled with an inefficient, disjointed workflow that caused missed SLAs, partner frustration, and compounding manual overhead.</p>
+          <p>The Operations Transformation was an effort across two phases to reimagine this workflow from the ground up: starting with rigorous diagnosis, moving through internal and external research, and culminating in an MVP redesign that I led through design and build, which launched to all partners in June 2026.</p>
           <div class="callout">
             <h4>THE CORE PROBLEM</h4>
             <p>How might we simplify the Operations Phase so deal processors of varying skill levels can efficiently conduct milestone reviews, provide detailed feedback for installers, and reduce downstream business risk, enabling install partners to quickly resolve problems and ultimately decrease milestone rejections.</p>
@@ -139,9 +139,9 @@
             <li>Explore whether EverBright could achieve our goals without changing the installer process</li>
           </ul>
           <h4>WHAT WE LEARNED</h4>
-          <p>Speed is everything for installers. Partners are laser-focused on getting paid. They're most frustrated by what slows them down, and they're willing to overlook other frictions if payment velocity is preserved.</p>
-          <p>EverBright wasn't meeting its partners' structural needs. In most scenarios, installers have multiple team members navigating the platform simultaneously — but the UI wasn't designed to support that at all.</p>
-          <p>The rejection process was a major differentiator, but not in a good way. Competitor analysis revealed that EverBright's rejection and resubmission process was significantly more painful than our competitors' processes.</p>
+          <p><strong>Speed is everything for installers.</strong> Partners are laser-focused on getting paid. They're most frustrated by what slows them down, and they're willing to overlook other frictions if payment velocity is preserved.</p>
+          <p><strong>EverBright wasn't meeting its partners' structural needs.</strong> In most scenarios, installers have multiple team members navigating the platform simultaneously — but the UI wasn't designed to support that at all.</p>
+          <p><strong>The rejection process was a major differentiator, but not in a good way.</strong> Competitor analysis revealed that EverBright's rejection and resubmission process was significantly more painful than our competitors' processes.</p>
           <div class="callout">
             <h4>KEY TAKEAWAY</h4>
             <p>External research confirmed we’re addressing the right problems. While the existing UI presents navigation challenges, the overall user flow remains intuitive. Importantly, the friction experienced by our internal team directly affects our partners, meaning that improving internal systems will ultimately resolve our partners’ most significant pain points.</p>
@@ -165,7 +165,7 @@
           <h4>KEY INSIGHTS</h4>
           <div class="grid2 grid4">
             <div><p class="big">01</p><p><strong>New elements will require training support</strong><br>All users completed tasks successfully but many missed new UI elements. Not a design flaw, but a change management opportunity. Training materials became a launch requirement.</p></div>
-            <div><p class="big">02</p><p><strong>Project tab missing key details</strong><br>Deal Processors needed azimuth, tilt, and array-level data in the project tab to fully move off the project phase. These details were addressed in the final design.</p></div>
+            <div><p class="big">02</p><p><strong>Project tab missing key details</strong><br>Deal processors needed azimuth, tilt, and array-level data in the project tab to fully move off the project phase. These details were addressed in the final design.</p></div>
             <div><p class="big">03</p><p><strong>System photos created a regression</strong><br>Splitting system photos into subtasks was well-received, but inadvertently removed bulk download. A "download all" button was prioritized for final design.</p></div>
             <div><p class="big">04</p><p><strong>Handoff flows needed more detail</strong><br>Review flows needed to explicitly cover primary-to-secondary handoff, rejection and approval comments, and change highlighting on resubmission.</p></div>
           </div>
@@ -182,6 +182,7 @@
 
           <h3>The Launch Decision</h3>
           <p>Due to company prioritization changes, the build got pushed up against EverBright's sales season – a period when large releases were typically restricted to ease the burden of product changes on customers. I pitched the idea of forgoing a beta launch to my product counterpart, who aligned on my reasoning. We then brought the pitch to leadership together.</p>
+          <p>My case was straightforward. A beta during sales season would ask installers to learn a new system at their busiest time, and ask our deal processors to switch between two systems all day. Launching fully beforehand meant one system for everyone, more feedback, and time to train. The trade-off was a bigger impact if something broke, so I proposed we offset that risk with heavier QA instead of a beta.</p>
           <p>Four possible launch pathways were presented, each highlighting different business-wide implications:</p>
           <ol class="numbered">
             <li><span class="n">01</span><span>Shortened beta in May, full launch at start of sales season<span class="detail">Minimal context switching for internal users, but all users must learn the new system at the start of peak season.</span></span></li>
@@ -191,21 +192,21 @@
           </ol>
           <div class="callout">
             <h4>OUTCOME</h4>
-            <p>We prioritized QA and other testing to reduce risk and enable a full-feature release to all customers ahead of sales season – my team and I's preferred approach. The launch resulted in zero app downtime and no customer-reported bugs during the release period.</p>
+            <p>We prioritized QA and other testing to reduce risk and enable a full-feature release to all customers ahead of sales season – the approach my team and I advocated for. The launch resulted in zero app downtime and no customer-reported bugs during the release period.</p>
           </div>
 
           <h3>Key Results</h3>
           <div class="grid2 grid4">
             <div><p class="big">95% +</p><p>Milestones reviewed on time after launch, SLA expectations successfully maintained.</p></div>
             <div><p class="big">7%</p><p>Decrease in milestone rejection rate, measured from the month preceding to the month following launch.</p></div>
-            <div><p class="big">2 minute</p><p>Reduction in average time-per-review. This represents a 20% capacity increase with zero additional headcount required.</p></div>
+            <div><p class="big">2 min</p><p>Reduction in average time-per-review. This represents a 20% capacity increase with zero additional headcount required.</p></div>
             <div><p class="big">70%</p><p>Decrease in engineering maintenance time on legacy code (reported by engineering).</p></div>
           </div>
 
           <h4>ADDITIONAL IMPACT</h4>
           <ul class="bullets">
             <li>Unique URL and URL sub-routing enables users to immediately share and investigate issues with their team – eliminating the need to manually type out job &amp; organization details entirely</li>
-            <li>Integrated design system into the product and contributing over 10 components and patterns, maintaining consistency across EverBright's products</li>
+            <li>Integrated the design system into the product, contributing over 10 components and patterns and maintaining consistency across EverBright's products</li>
           </ul>
         </div>
         <figure class="fig-mid">

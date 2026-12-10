@@ -61,10 +61,10 @@
         <div class="container"><div class="col">
           <h2 id="overview">Overview</h2>
           <p>EverBright is a residential solar financing company. Solar installers use the platform to track and provide proof of installation, ultimately receiving payment when the installation is approved by EverBright. It is common for installations to change from initial proposal to install – these project updates are tracked via Change Orders.</p>
-          <p>EverBright requires install partners to submit changes using three separate change order tasks in a workflow, differentiating between Homeowner Change Orders (HCO), No Cost Change Orders (NCCO), and Installer Change Orders (ICO). Both installers and internal deal processing teams found this system confusing, it wasn't clear when each type was required or why.</p>
+          <p>EverBright requires install partners to submit changes using three separate change order tasks in a workflow, differentiating between Homeowner Change Orders (HCO), No Cost Change Orders (NCCO), and Installer Change Orders (ICO). Both installers and internal deal processing teams found this system confusing; it wasn't clear when each type was required or why.</p>
           <div class="callout">
             <h4>THE CORE PROBLEM</h4>
-            <p>The change order submission process is cumbersome, it is not clear what specific change orders are required, when, or what might have changed in the project to cause them. This causes confusion for both parties and ultimately leads to longer review times, missed SLA timelines, and delayed installer payments.</p>
+            <p>The change order submission process is cumbersome: it isn't clear which change orders are required, when, or what changed in the project to trigger them. This causes confusion for both parties and ultimately leads to longer review times, missed SLA timelines, and delayed installer payments.</p>
           </div>
           <p class="hmw">How might we lessen unnecessary change orders and subsequent reviews by systematizing the change order submission experience?</p>
         </div></div>
@@ -78,7 +78,7 @@
           <div class="grid2 grid4">
             <div><p class="big">01</p><p><strong>Unclear for installers</strong><br>It wasn't clear to installers what change order task was required and why, leading to incorrect submissions and avoidable rework.</p></div>
             <div><p class="big">02</p><p><strong>Unclear for deal processing</strong><br>Internal deal processing teams also lacked clarity on which change order type was needed, creating review bottlenecks and inconsistent handling.</p></div>
-            <div><p class="big">03</p><p><strong>The platform already knew</strong><br>The platform had the data to determine when a change order was required and what type but wasn't configured to surface this information to users.</p></div>
+            <div><p class="big">03</p><p><strong>The platform already knew</strong><br>The platform had the data to determine when a change order was required and what type, but wasn't configured to surface this information to users.</p></div>
             <div><p class="big">04</p><p><strong>Excess tasks in Operations</strong><br>Three separate tasks created unnecessary volume in the Ops workflow, inflating review queues and contributing to increased cognitive load for users.</p></div>
           </div>
           <blockquote class="quote italic">
@@ -92,7 +92,7 @@
         <div class="container"><div class="col">
           <p class="phase">THE SOLUTION</p>
           <h2 id="solution">One Task, System-Driven Guidance</h2>
-          <p>The work consolidated all change order subtasks into a single Change Order task, and combined the HCO and NCCO subtasks into a singular Homeowner Change Orders subtask. A new modal guides installers through the process, surfacing what rule was broken and presenting only the relevant options.</p>
+          <p>The work consolidated all change order subtasks into a single Change Order task, and combined the HCO and NCCO subtasks into a single Homeowner Change Orders subtask. A new modal guides installers through the process, surfacing what rule was broken and presenting only the relevant options.</p>
           <ol class="numbered">
             <li><span class="n">01</span><span>Consolidate all change order tasks into a single Change Order task, reducing workflow noise in Ops</span></li>
             <li><span class="n">02</span><span>Combine the HCO and NCCO subtasks into a unified Homeowner Change Orders subtask</span></li>
@@ -129,7 +129,7 @@
           <h3>No Cost Change Order (NCCO) Flow</h3>
           <p>Triggered when there has been a name change and a No Cost Change Order is required. The NCCO flow offers flexibility; installers can keep their existing quote or select a new one.</p>
           <ol class="numbered steps">
-            <li><span class="n">01</span><span>System detects name change<span class="detail">The platform identifies that a name change has occurred and that an NCCO is required. The Change Order task becomes required, user is presented modal with relevant context.</span></span></li>
+            <li><span class="n">01</span><span>System detects name change<span class="detail">The platform identifies that a name change has occurred and that an NCCO is required. The Change Order task becomes required, and the user sees a modal explaining what changed.</span></span></li>
             <li><span class="n">02</span><span>Explanation of what changed<span class="detail">The modal communicates which rule was broken and explains why a change order is needed, removing ambiguity for the installer.</span></span></li>
             <li><span class="n">03</span><span>Quote selection – flexible<span class="detail">The installer is offered the choice to keep the current quote or select a new quote. The existing quote is visually identified, and new vs. existing values are shown for comparison.</span></span></li>
             <li><span class="n">04</span><span>NCCO generated<span class="detail">Upon confirmation, the appropriate change order is generated and sent out for signature.</span></span></li>
@@ -140,9 +140,9 @@
         </figure>
         <div class="col">
           <h3>Homeowner Change Order (HCO) Flow</h3>
-          <p>Triggered when there has been a project or price change that requires an HCO. This flow is more prescriptive, the installer is required to select a new quote.</p>
+          <p>Triggered when there has been a project or price change that requires an HCO. This flow is more prescriptive: the installer must select a new quote.</p>
           <ol class="numbered steps">
-            <li><span class="n">01</span><span>System detects pricing or project change<span class="detail">The platform identifies that a production tolerance rule has been broken – triggering an HCO. The Change Order task becomes required, user is presented modal with relevant context.</span></span></li>
+            <li><span class="n">01</span><span>System detects pricing or project change<span class="detail">The platform identifies that a production tolerance rule has been broken – triggering an HCO. The Change Order task becomes required, and the user sees a modal explaining what changed.</span></span></li>
             <li><span class="n">02</span><span>Signed quote shown, new quote required<span class="detail">The current signed quote is displayed. Because an HCO is required, they <strong>must</strong> select a new quote.</span></span></li>
             <li><span class="n">03</span><span>New quote selection<span class="detail">Available quotes are presented with key details visible for comparison. The installer selects the appropriate new quote to proceed.</span></span></li>
             <li><span class="n">04</span><span>HCO generated<span class="detail">The Homeowner Change Order is generated with the required document package and sent for signature.</span></span></li>
