@@ -12,7 +12,7 @@ Collected during the Wix rebuild, to address once every page is built.
 
 ## Homepage
 - [x] Typos: varied, research-informed, led
-- [ ] Project cards describe work, not results. Add one number per card.
+- [x] Card copy rewritten with one result each; first card retitled "EverBright Operations Transformation" to match its case study
 - [ ] Previous Work: Openthink and Adaya Beauty don't link anywhere. Link or trim.
 - [ ] Check the Customer Dashboard thumbnail crop.
 
