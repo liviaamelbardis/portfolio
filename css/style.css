@@ -146,7 +146,7 @@ h1 em, h2 em { font-style: italic; }
 /* Featured projects */
 
 .work { background: var(--band); padding: 96px 0 120px; }
-.work .intro { max-width: 755px; }
+.work .intro { max-width: 755px; margin-inline: auto; text-align: center; }
 .work h2 { font-size: 32px; }
 .work .intro p { line-height: 1.6; margin: 60px 0 0; }
 
@@ -177,10 +177,19 @@ h1 em, h2 em { font-style: italic; }
 .project h3 { font-family: var(--body); font-weight: 700; font-size: 28px; line-height: 1.2; color: var(--plum); margin-bottom: 30px; }
 .project p { margin: 0 0 38px; }
 
-.previous { max-width: 755px; margin: 210px auto 0; }
-.previous h2 { font-size: 28px; margin-bottom: 28px; }
-.previous p { margin: 0 0 20px; }
+.previous {
+  max-width: 876px;
+  margin: 70px auto 0;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04), 0 1px 6px rgba(0, 0, 0, 0.1);
+  padding: 46px 56px 52px;
+}
+.previous h2 { font-family: var(--body); font-weight: 700; font-size: 28px; line-height: 1.2; color: var(--plum); margin-bottom: 26px; }
+.previous p { margin: 0 0 27px; }
+.previous p:last-child { margin-bottom: 0; }
 .previous strong { font-weight: 700; }
+.previous a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* About */
 
@@ -252,7 +261,8 @@ h1 em, h2 em { font-style: italic; }
   .project h3 { font-size: 24px; margin-bottom: 16px; }
   .project p { margin-bottom: 24px; }
   .thumb, .project:first-child .thumb { height: auto; aspect-ratio: 4 / 3; }
-  .previous { margin-top: 96px; }
+  .previous { margin-top: 40px; padding: 32px 22px 36px; }
+  .previous h2 { font-size: 24px; }
 
   .about { padding: 72px 0; }
   .about .inner { grid-template-columns: 1fr; gap: 32px; }
