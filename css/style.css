@@ -147,7 +147,7 @@ h1 em, h2 em { font-style: italic; }
 
 .work { background: var(--band); padding: 96px 0 120px; }
 .work .intro { max-width: 755px; margin-inline: auto; text-align: center; }
-.work h2 { font-size: 32px; }
+.work .intro h2 { font-family: var(--body); font-weight: 700; font-size: 32px; line-height: 1.2; color: var(--plum); }
 .work .intro p { line-height: 1.6; margin: 60px 0 0; }
 
 .projects { list-style: none; margin: 96px auto 0; padding: 0; display: grid; gap: 70px; max-width: 876px; }
