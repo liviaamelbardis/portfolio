@@ -65,12 +65,12 @@ Page: /conveyor-ai-risk-agent. Placeholders show as dashed plum boxes or highlig
 
 - [ ] Lauren's role (Team meta + "Building it" section)
 - [ ] Month and year for the timeline
-- [ ] Results strip: engineering weeks avoided
+- [ ] 230%: what was measured, over what period
+- [ ] Quote: confirm it's about this work, not the agent overall; OK to use publicly?
 - [ ] Context: confirm the Conveyor description; decide whether to name the product
 - [ ] Four problem-statement descriptions (Confidence, Accuracy, Judgment, Follow-through)
 - [ ] Counts: "Four of five," "one of four," "three of four"
 - [ ] Status of the three kept capabilities (shipped or queued?)
-- [ ] Business case for vendor-first, and who championed it
-- [ ] Results: usage once the flag is on, PR status
+- [ ] Optional: engineering weeks avoided, PR status
 - [ ] Visuals: prototype, decision diagram (Claude draws), before/after nav, vendor page after, optional vendor list tags
 - [ ] When ready: link from homepage and the next-link chain
