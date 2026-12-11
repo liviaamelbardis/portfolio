@@ -432,6 +432,14 @@ figcaption { font-size: 14px; line-height: 1.6; text-align: center; margin-top: 
 .lightbox .close { position: fixed; top: 12px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--white); color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; }
 .lightbox .hint { position: fixed; top: 20px; left: 24px; margin: 0; color: #ddd; font-size: 14px; }
 
+/* Draft placeholders (remove before linking a page) */
+.ph { border: 2px dashed var(--plum); border-radius: 8px; background: rgba(156, 27, 120, 0.04); color: var(--plum); padding: 20px 24px; font-size: 14px; line-height: 1.5; }
+.ph b { display: block; font-family: var(--heading); font-weight: 600; letter-spacing: 0.02em; margin-bottom: 4px; }
+.ph.img { min-height: 260px; display: grid; place-content: center; text-align: center; }
+mark.ph-inline { background: rgba(156, 27, 120, 0.1); color: var(--plum); border: 1px dashed var(--plum); border-radius: 4px; padding: 0 4px; }
+.glossary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; }
+.glossary .card h3 { font-size: 18px; margin: 0 0 6px; }
+
 @media (max-width: 900px) {
   .cs { font-size: 16px; }
   .cs-hero { padding: 40px 0 56px; }
@@ -467,4 +475,5 @@ figcaption { font-size: 14px; line-height: 1.6; text-align: center; margin-top: 
   .results li:last-child { border-radius: 0 0 8px 8px !important; }
   .cs-next .next { text-align: left; }
   .cs-next .title { font-size: 20px; }
+  .glossary { grid-template-columns: minmax(0, 1fr); }
 }

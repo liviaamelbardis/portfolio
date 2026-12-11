@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Risk Agent | Livia Abuls</title>
+  <meta name="claude:search" content="A draft product design case study page about designing for trust in an AI agent that rates the risk of software vendors, behind a simple password screen. Covers a glossary of terms, a prototype study with five customers, the decision to drop a planned chat feature, and a vendor-first redesign the designer built and shipped. Marked placeholders stand in for images and results.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="./">Livia Abuls</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="btn" href="./#work">Work</a>
+        <a class="btn" href="./#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="gate" id="gate">
+      <form>
+        <h1>Guest Area</h1>
+        <p>Please enter the password below</p>
+        <label for="pw">Password</label>
+        <input id="pw" type="password" autocomplete="off" required>
+        <p class="error" role="alert"></p>
+        <button class="btn" type="submit">Go</button>
+      </form>
+    </section>
+
+    <article class="cs protected" id="protected" hidden>
+      <section class="cs-hero">
+        <div class="container"><div class="col">
+          <ul class="tags" aria-label="Project tags">
+            <li>AI AGENT UX</li><li>B2B SAAS</li><li>RESEARCH</li><li>DESIGN ENGINEERING</li>
+          </ul>
+          <h1>Designing for Trust in an AI Risk Agent</h1>
+          <p class="subtitle">Testing a planned agent chat with five customers, learning it was aimed one level too low, and redirecting the work into a vendor-first flow I built and shipped in two weeks.</p>
+          <dl class="meta">
+            <div><dt>ROLE</dt><dd>Senior Product Designer</dd></div>
+            <div><dt>TEAM</dt><dd>Product Manager<br>Engineering Lead<br><mark class="ph-inline">Lauren's role?</mark></dd></div>
+            <div><dt>TIMELINE</dt><dd>2 weeks, <mark class="ph-inline">month year</mark></dd></div>
+          </dl>
+          <div class="results" aria-label="Key results">
+            <p class="phase">RESULTS</p>
+            <ul>
+              <li><strong>2 weeks</strong>from the first customer session to code in review</li>
+              <li><strong>6</strong>changes to the product I built and shipped for engineering review</li>
+              <li><strong><mark class="ph-inline">X weeks</mark></strong><mark class="ph-inline">of engineering time not spent on a chat the evidence didn't support</mark></li>
+            </ul>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="context">
+        <div class="container"><div class="col">
+          <h2 id="context">Some Context</h2>
+          <p>When a company buys software, its security team has to vet the vendor first: read their security documentation, questionnaires and certifications, then decide whether the risk is acceptable. That process is called third-party risk management, and at most companies it's slow, manual and spread across spreadsheets and tickets.</p>
+          <p>Conveyor builds an AI agent that does the first pass. It reviews a vendor's documentation, produces findings and an overall risk rating, and packages it all into a report the customer's team can act on. <mark class="ph-inline">Check this description, and whether to name the product.</mark></p>
+          <p>A few terms come up throughout this case study:</p>
+          <div class="glossary">
+            <div class="card"><h3>Vendor</h3><p>A company whose software your company buys or uses. Every vendor gets reviewed before it's approved, and again over time.</p></div>
+            <div class="card"><h3>Assessment</h3><p>One review of one vendor at one point in time. The agent reads the vendor's documents and produces findings, a rating and a PDF report.</p></div>
+            <div class="card"><h3>Finding</h3><p>A specific claim the agent makes about a vendor, like "this vendor encrypts customer data at rest," tied back to a source document.</p></div>
+            <div class="card"><h3>Residual risk rating</h3><p>The overall verdict: how much risk is left once the vendor's security controls are accounted for. It drives the final call to approve, approve with conditions, or reject.</p></div>
+          </div>
+        </div>
+        <figure class="fig-wide">
+          <div class="ph img"><b>DIAGRAM · WHERE THE DECISION HAPPENS</b>The agent produces a rating and a PDF in Conveyor → the customer takes the PDF into their own tool (Jira, Linear, OneTrust, a procurement ticket) → the decision is made and recorded there. I'll draw this in the site's style.</div>
+        </figure>
+        </div>
+      </section>
+
+      <section class="plain" aria-labelledby="problem">
+        <div class="container"><div class="col">
+          <p class="phase">THE PROBLEM</p>
+          <h2 id="problem">"Why Did It Rate This Medium?"</h2>
+          <p>Customers couldn't see how the agent reached a rating, and had no way to act when it looked wrong. That came straight from them, not from us:</p>
+          <ul class="bullets">
+            <li>Leadership at one customer kept asking, "Why did Conveyor rate this medium?"</li>
+            <li>Another wanted the agent's reasoning exposed so they could defend a rating internally.</li>
+            <li>A third had already asked for an editable version of the report.</li>
+          </ul>
+          <p>Re-running an assessment with new information often didn't change the outcome either. The team's proposed fix was an agent chat on the assessment page: hover over or click any finding to ask the agent why, or to correct it.</p>
+        </div>
+        <figure class="fig-wide">
+          <div class="ph img"><b>IMAGE · THE PROTOTYPE WE TESTED</b>Lovable prototype: an assessment with every finding on the page and a chat open behind one of them. Rough is fine. This shows what we almost built.</div>
+        </figure>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="approach">
+        <div class="container"><div class="col">
+          <p class="phase">APPROACH</p>
+          <h2 id="approach">Test the Chat Before Building It</h2>
+          <p>Before anyone built the chat, I wrote a testable hypothesis and put a prototype in front of customers.</p>
+          <div class="callout">
+            <h4>HYPOTHESIS</h4>
+            <p>If users can drill into any finding, claim or source through an agent chat, they'll resolve questions and errors in the product instead of reaching out to our team.</p>
+          </div>
+          <p>Our PM's plan started as a list of features. I broke it down into the problems underneath first, so the study could test whether those problems were real before we committed to a solution:</p>
+          <div class="glossary">
+            <div class="card"><p class="big">01</p><p><strong>Confidence</strong><br>Do users trust the rating enough to act on it?</p></div>
+            <div class="card"><p class="big">02</p><p><strong>Accuracy</strong><br>When the agent is wrong, can users tell, and fix it?</p></div>
+            <div class="card"><p class="big">03</p><p><strong>Judgment</strong><br>When users disagree, is it an error or a different risk appetite?</p></div>
+            <div class="card"><p class="big">04</p><p><strong>Follow-through</strong><br>What happens after the rating, and where?</p></div>
+          </div>
+          <p class="ph" style="margin:24px 0"><b>CHECK</b>The four one-line descriptions above are mine, inferred from the labels in your write-up. Edit them so they match what you actually tested.</p>
+          <p>I built a prototype in Lovable that showed every finding on the page, with a chat behind each one, and talked to five customers over a week:</p>
+          <table class="methods">
+            <thead><tr><th scope="col">CUSTOMER</th><th scope="col">FORMAT</th></tr></thead>
+            <tbody>
+              <tr><td>Customer support software company</td><td>Usability test with the prototype</td></tr>
+              <tr><td>Social media software company</td><td>Usability test with the prototype</td></tr>
+              <tr><td>Health-tech nonprofit</td><td>Context interview</td></tr>
+              <tr><td>Law firm</td><td>Customer call on the same topics</td></tr>
+              <tr><td>Security analytics company</td><td>Customer call on the same topics</td></tr>
+            </tbody>
+          </table>
+          <p>I also sat down with our engineering lead on scope. His main flag was persistence: decide up front whether corrections and chat history get saved, because retrofitting that later is hard. So one of my study objectives was learning what persistence users actually expect.</p>
+        </div></div>
+      </section>
+
+      <section class="plain" aria-labelledby="learned">
+        <div class="container"><div class="col">
+          <p class="phase">WHAT I LEARNED</p>
+          <h2 id="learned">Aimed One Level Too Low</h2>
+          <p>Users cared about the overall residual risk rating, not about how individual findings were reached.</p>
+          <ol class="numbered steps">
+            <li><span class="n">01</span><span>They went to the rating first<span class="detail">One participant opened by wishing she could adjust the rating before the PDF was final. Another's first reaction was to the residual risk. The law firm wanted "approved" instead of "approved with provisions."</span></span></li>
+            <li><span class="n">02</span><span>They mostly understood the reasoning<span class="detail">When they disagreed, it was a judgment difference, not an agent error. One participant could see exactly why a vendor was rated high; it just didn't match how her team weighs risk.</span></span></li>
+            <li><span class="n">03</span><span>The decision lives outside the product<span class="detail"><mark class="ph-inline">Four of five</mark> customers make the final call in their own tools (Linear, Jira, OneTrust, a procurement ticket) and attach the PDF as the record. Only one hands the report to an approver as is.</span></span></li>
+            <li><span class="n">04</span><span>Disagreement mostly doesn't come to us<span class="detail">Only <mark class="ph-inline">one of four</mark> customers reached out to our team when a rating felt off. The rest logged their own call or moved on. That undercut the "instead of reaching out to our team" half of the hypothesis.</span></span></li>
+            <li><span class="n">05</span><span>Seeing the report isn't the same as trusting it<span class="detail">Reading the report on the page, without downloading it, was welcome. But confidence came from clickable sources and being able to act.</span></span></li>
+          </ol>
+          <div class="callout">
+            <h4>WHAT HELD UP</h4>
+            <p>Explainability: <mark class="ph-inline">three of four</mark> customers hit a real "why" moment, often about inputs like the use case or instructions they'd given the agent. And fixing genuine agent errors, scoped to a single assessment.</p>
+          </div>
+          <p>I pushed back on my own synthesis along the way. I cut findings that came from my prompts rather than from participants, and flagged our small, opt-in sample as directional, not proof of demand.</p>
+          <p class="ph"><b>CHECK THE COUNTS</b>Five customers took part, but two findings say "of four." Either one customer didn't cover that topic (say so: "of the four who discussed it") or the count should be out of five.</p>
+        </div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="decision">
+        <div class="container"><div class="col">
+          <p class="phase">THE DECISION</p>
+          <h2 id="decision">From Findings to Vendors</h2>
+          <p>I recommended we stop pursuing finding-level chat and rating overrides, and the team agreed. I kept the three things the evidence did support:</p>
+          <ol class="numbered">
+            <li><span class="n">01</span><span>Show the full assessment on the page</span></li>
+            <li><span class="n">02</span><span>Make every finding traceable to its source and the inputs behind it</span></li>
+            <li><span class="n">03</span><span>Let users flag genuine agent errors on a single assessment</span></li>
+          </ol>
+          <p class="ph" style="margin-bottom:24px"><b>STATUS?</b>Did these three ship, or are they queued? One line here either way.</p>
+          <p>The bigger move was structural. If users think in terms of a vendor's overall risk, a separate page for every point-in-time assessment works against them. Our product analytics backed that up from the other side: vendor pages were rarely visited, and most vendors marked active had no assessment attached at all.</p>
+          <p>So I proposed a vendor-first flow: retire the standalone assessment pages and make the vendor page the place users start, follow and review every assessment.</p>
+          <div class="callout">
+            <h4>BEING HONEST ABOUT THE EVIDENCE</h4>
+            <p>The study showed where users focus, but it didn't show they feel pain from the one-assessment-at-a-time model. Vendor-first is partly a user finding and partly a business bet, and I framed it that way when I wrote the hypothesis for it.</p>
+          </div>
+          <p class="ph"><b>THE BUSINESS CASE</b>One or two sentences: why continuous, vendor-level risk monitoring matters to Conveyor, and who championed the bet.</p>
+        </div></div>
+      </section>
+
+      <section class="plain" aria-labelledby="build">
+        <div class="container"><div class="col">
+          <p class="phase">BUILDING IT</p>
+          <h2 id="build">Designing in Code</h2>
+          <p>After a UI review with <mark class="ph-inline">Lauren's role</mark>, I prototyped the flow and then built it myself. Everyone on our team is empowered to build and ship. Our repository's guidelines set the ground rules for working with Claude, and an engineer reviews every pull request. The rest was me and Claude.</p>
+          <p>That meant the decision from the study turned into working software in days instead of sitting in a backlog. I shipped it behind a feature flag in six pull requests:</p>
+          <ul class="bullets">
+            <li>Home becomes "Assess a vendor," so every review starts from the vendor</li>
+            <li>The standalone Assessments list leaves the navigation; old links redirect to the vendor, and its history shows every run</li>
+            <li>Assessment status sits above the tabs on the vendor page, with an approval pop-up and Download PDF as the primary action</li>
+            <li>The vendor list gets an assessment column, with approvals pinned to the top</li>
+            <li>Automated monitoring runs stay out of the way; a person starting a review replaces them</li>
+            <li>Failed and Completed tags in the vendor list, with a way to dismiss a failure</li>
+          </ul>
+        </div>
+        <figure class="fig-wide">
+          <div class="ph img"><b>IMAGE · BEFORE / AFTER NAVIGATION</b>Side by side: the old Assessments list as a main destination vs. home as "Assess a vendor."</div>
+        </figure>
+        <figure class="fig-wide">
+          <div class="ph img"><b>IMAGE · THE VENDOR PAGE, AFTER</b>Assessment status above the tabs, the approval pop-up, Download PDF as the primary action. The payoff screen.</div>
+        </figure>
+        <figure class="fig-wide">
+          <div class="ph img"><b>OPTIONAL IMAGE · VENDOR LIST WITH TAGS</b>Failed and Completed tags and pinned approvals. Or a finding traced to its source, if that UI exists.</div>
+        </figure>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="impact">
+        <div class="container"><div class="col">
+          <p class="phase">IMPACT</p>
+          <h2 id="impact">What Changed</h2>
+          <p>The study changed the roadmap before we spent engineering time on the wrong thing.</p>
+          <ul class="bullets">
+            <li><strong>We didn't build finding-level chat.</strong> That saved a build the evidence didn't support, along with the persistence decisions our engineering lead had flagged as hard to undo.</li>
+            <li><strong>The findings shaped what came next.</strong> When the "talk to the agent" project came to me, I reframed it from "chat" to "unblock the agent." On another, I recommended keeping decision marking internal rather than customer-facing.</li>
+            <li><strong>The product's structure is shifting.</strong> Users will check on assessments from the vendor, not from a list of one-off runs.</li>
+          </ul>
+          <p class="ph" style="margin-bottom:24px"><b>RESULTS PENDING</b>Usage numbers once the flag is on, the engineering time avoided, and the current PR status (merged / in review).</p>
+          <div class="callout">
+            <h4>HOW WE'LL KNOW IT WORKED</h4>
+            <p>More risk reviews that start and end on the vendor page, more return visits per vendor between assessments, and data on which parts of an assessment people actually read. The first step is instrumenting the vendor page, since there was almost no tracking there before.</p>
+          </div>
+          <p><strong>Still open:</strong> whether a user's adjusted rating should ever live in the product. Customers were split, so we're watching for it in regular conversations rather than building for it.</p>
+        </div></div>
+      </section>
+
+      <nav class="cs-next" aria-label="More work">
+        <div class="container">
+          <a href="./#work"><span class="label">← BACK</span><span class="title">All work</span></a>
+          <a class="next" href="eb-operations-redesign.html"><span class="label">NEXT CASE STUDY →</span><span class="title">EverBright Operations Transformation</span></a>
+        </div>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Livia Abuls | Milwaukee, Wisconsin</span>
+      <nav aria-label="Footer">
+        <a href="https://www.linkedin.com/in/livia-abuls/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="files/resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="./#work">Recent Work</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/gate.js"></script>
+  <script src="js/lightbox.js"></script>
+</body>
+</html>
